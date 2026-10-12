@@ -1,0 +1,20 @@
+# Secrets
+.env
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Editor / tools
+.vscode/
+.idea/
+.claude/
+
+# Local files not part of the course
+LLMAPP/new_docs/
